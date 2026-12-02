@@ -4,9 +4,9 @@ An AI-powered Machine Learning application that predicts the risk of Fever, Diab
 
 🎯 Objective
 
-To build a unified system for disease risk prediction using trained classification models and probability scores.
+To build a unified disease risk prediction system using trained classification models, model comparison, and probability-based predictions.
 
-✨ Key Features
+✨ Features
 
 - 🩺 Fever, Diabetes & Heart Disease Prediction
 - 🤖 Multiple ML Algorithm Comparison
@@ -19,6 +19,14 @@ To build a unified system for disease risk prediction using trained classificati
 
 Python • Pandas • NumPy • Scikit-learn • Streamlit
 
+🔬 Workflow
+
+Health Data → Preprocessing → Model Comparison → Best Model → Disease Prediction → Probability Score
+
 🚀 Application
 
-Users can enter health-related details and receive instant disease risk predictions with probability scores.
+Users can enter health-related details and receive instant disease risk predictions with probability scores through the Streamlit web application.
+
+👨‍💻 Project Type
+
+Machine Learning | Classification | Healthcare | Streamlit Web Application
